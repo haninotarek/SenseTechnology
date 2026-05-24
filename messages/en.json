@@ -1,0 +1,341 @@
+{
+  "meta": {
+    "title": "Sense Technology | Scientific & Laboratory Equipment Supplier",
+    "description": "Sense Technology — authorized distributor of Mantech (Canada) and Quality & Innovation Technologies (Jordan). Scientific, laboratory, and research equipment plus everything related to gases across Egypt and MENA."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "products": "Products",
+    "partners": "Partners",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "getInTouch": "Get in touch",
+    "viewAll": "View all",
+    "explore": "Explore",
+    "scrollDown": "Scroll down",
+    "switchLanguage": "Switch language",
+    "toggleTheme": "Toggle theme",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "whatsapp": "Chat on WhatsApp",
+    "visitWebsite": "Visit website",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "followUs": "Follow us"
+  },
+  "home": {
+    "hero": {
+      "badge": "Authorized distributor of Mantech Canada",
+      "title": "Professional scientific & laboratory solutions",
+      "titleHighlight": "across Egypt and the MENA region",
+      "subtitle": "Sense Technology specializes in supplying scientific, laboratory, and research equipment — plus everything related to gases — to universities, research centers, and industry.",
+      "ctaPrimary": "Request a technical consultation",
+      "ctaSecondary": "Browse products",
+      "stat1Label": "Years of experience",
+      "stat1Value": "15+",
+      "stat2Label": "Clients & partners",
+      "stat2Value": "200+",
+      "stat3Label": "Authorized distributorships",
+      "stat3Value": "2"
+    },
+    "services": {
+      "eyebrow": "Our Services",
+      "title": "Integrated services for research and industry",
+      "subtitle": "From equipment supply to technical support and specialized gas consulting.",
+      "items": {
+        "supply": {
+          "title": "Scientific equipment supply",
+          "description": "Laboratory, research, and scientific instruments from accredited global partners."
+        },
+        "support": {
+          "title": "Technical support",
+          "description": "Maintenance, operation, and training on the latest laboratory instruments."
+        },
+        "gas": {
+          "title": "Gas solutions",
+          "description": "Everything related to industrial and laboratory gases and their accessories."
+        },
+        "consult": {
+          "title": "Specialized consulting",
+          "description": "Chemical engineering consultations for labs, factories, and research centers."
+        }
+      }
+    },
+    "partners": {
+      "eyebrow": "Strategic Partners",
+      "title": "We distribute products from world-leading companies",
+      "subtitle": "Authorized partnerships that guarantee instrument quality and after-sales service.",
+      "mantech": {
+        "name": "Mantech Inc.",
+        "country": "Canada",
+        "tagline": "Primary authorized distributor",
+        "description": "Canadian instruments specialized in water and environmental analysis — high precision and industrial reliability.",
+        "cta": "Visit website"
+      },
+      "qatana": {
+        "name": "Quality & Innovation Technologies",
+        "country": "Jordan",
+        "tagline": "Formerly Qatana Scientific Instruments",
+        "description": "Regional partner supplying scientific and laboratory instruments across the Middle East.",
+        "cta": "Visit website"
+      }
+    },
+    "whyUs": {
+      "eyebrow": "Why Sense Technology",
+      "title": "Engineering expertise and authorized partnerships",
+      "items": {
+        "expertise": {
+          "title": "Chemical engineering expertise",
+          "description": "Led by Eng. Wael Elsharkawy with extensive sales and technical support experience."
+        },
+        "quality": {
+          "title": "Certified instrument quality",
+          "description": "Products from global partners with rigorous standards and original warranty."
+        },
+        "support": {
+          "title": "Fast technical support",
+          "description": "Local technical team providing rapid response and routine maintenance."
+        },
+        "tailored": {
+          "title": "Tailored solutions",
+          "description": "Designs that fit universities, factories, and research centers."
+        }
+      }
+    },
+    "cta": {
+      "title": "Need a quote or a technical consultation?",
+      "subtitle": "Reach out today and our technical team will get back to you shortly.",
+      "button": "Contact us now"
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "About Us",
+      "title": "Chemical engineering expertise serving science and industry",
+      "subtitle": "Sense Technology is a specialist supplier of scientific, laboratory, and research instruments — built on deep chemical engineering expertise and technical sales experience for education, research, and industry across Egypt and the MENA region."
+    },
+    "story": {
+      "eyebrow": "Our story",
+      "title": "From an engineering vision to an authorized partner of leading manufacturers",
+      "p1": "Sense Technology was founded on a simple conviction: Egyptian labs and factories deserve direct access to the latest scientific instruments with the same quality and technical support standards available in global markets.",
+      "p2": "Led by Eng. Wael Elsayed Elsharkawy, we have built strategic partnerships with Mantech Canada for water and environmental analysis, and Quality & Innovation Technologies in Jordan for scientific instruments — delivering original products with fast local technical support."
+    },
+    "owner": {
+      "eyebrow": "Founder",
+      "name": "Eng. Wael Elsayed Elsharkawy",
+      "role": "Chemical Engineer — Sales & Technical Support",
+      "bio": "Chemical engineer with extensive experience in technical sales and the supply of scientific and laboratory equipment. Authorized distributor for Quality & Innovation Technologies in Jordan (formerly Qatana Scientific) and Mantech Canada, specialists in water analysis instruments. Passionate about bridging engineering knowledge with the practical needs of labs and factories.",
+      "tag1": "Chemical engineering",
+      "tag2": "Technical sales expert",
+      "tag3": "Gas systems specialist"
+    },
+    "values": {
+      "eyebrow": "What we stand for",
+      "title": "What makes Sense Technology different",
+      "vision": {
+        "title": "Our vision",
+        "description": "To be the most trusted partner in Egypt and MENA for scientific instrument supply and for supporting scientific and industrial research."
+      },
+      "mission": {
+        "title": "Our mission",
+        "description": "To deliver globally certified scientific and laboratory instruments with fast local technical support, and to provide engineering consulting that serves both research and production."
+      },
+      "values": {
+        "title": "Our values",
+        "description": "Quality, transparency, and technical expertise. We believe our customers' success is our success — so we build long-term relationships founded on trust."
+      }
+    }
+  },
+  "services": {
+    "hero": {
+      "eyebrow": "Services",
+      "title": "Integrated services for labs and research centers",
+      "subtitle": "From equipment supply to technical support and specialized consulting — everything your lab needs in one place."
+    },
+    "items": {
+      "supply": {
+        "title": "Scientific & laboratory equipment supply",
+        "description": "Certified laboratory, research, and scientific instruments from global partners — original products with manufacturer warranty.",
+        "features": [
+          "Water & environmental analysis instruments from Mantech Canada",
+          "Diverse lab instruments from Quality & Innovation Jordan",
+          "Original warranty and certified spare parts",
+          "On-site delivery and installation"
+        ]
+      },
+      "support": {
+        "title": "Technical support & maintenance",
+        "description": "Local technical team providing rapid response, scheduled maintenance, and hands-on operator training.",
+        "features": [
+          "Fault diagnosis and repair",
+          "Scheduled preventive maintenance",
+          "Operator training for lab staff",
+          "Remote technical assistance"
+        ]
+      },
+      "gas": {
+        "title": "Industrial & laboratory gas solutions",
+        "description": "Supply, installation, and maintenance of everything related to industrial and laboratory gases.",
+        "features": [
+          "Pure-gas cylinders for labs",
+          "Lab gas distribution systems",
+          "Pressure regulators and valves",
+          "Gas safety consulting"
+        ]
+      },
+      "consult": {
+        "title": "Specialized engineering consulting",
+        "description": "Chemical engineering consulting for labs, factories, and research centers — from lab design to selecting the right instrument.",
+        "features": [
+          "Greenfield lab design and fit-out",
+          "Instrument selection for the application",
+          "Technical and economic feasibility studies",
+          "Research project follow-up"
+        ]
+      }
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "Simple steps from inquiry to operation",
+      "steps": {
+        "step1": {
+          "title": "Initial consultation",
+          "description": "We listen to your needs and assess your lab or project requirements."
+        },
+        "step2": {
+          "title": "Solution proposal",
+          "description": "We pick the instrument or solution that best fits — sourced from our authorized partners."
+        },
+        "step3": {
+          "title": "Supply & installation",
+          "description": "On-site delivery and installation, plus hands-on training for your team."
+        },
+        "step4": {
+          "title": "Support & maintenance",
+          "description": "We stay with you after the sale to ensure peak performance and instrument lifetime."
+        }
+      }
+    }
+  },
+  "products": {
+    "hero": {
+      "eyebrow": "Products",
+      "title": "Scientific instruments from world-class partners",
+      "subtitle": "Browse the categories we distribute from Mantech Canada and Quality & Innovation Jordan."
+    },
+    "filters": {
+      "all": "All products",
+      "mantech": "Mantech (Canada)",
+      "qatana": "Quality & Innovation (Jordan)"
+    },
+    "mantech": {
+      "title": "Mantech Inc. — Canada",
+      "subtitle": "Specialists in water and environmental analysis with industrial precision",
+      "items": {
+        "water": {
+          "title": "Automated water analysis",
+          "category": "Water Analysis",
+          "description": "AutoMax systems for automated water sample analysis — pH, conductivity, alkalinity, hardness, and more."
+        },
+        "titration": {
+          "title": "Titration systems",
+          "category": "Titration",
+          "description": "PC-Titrate and PC-Titrate Lite for precise titration with full computer control."
+        },
+        "multi": {
+          "title": "Multiparameter instruments",
+          "category": "Multiparameter",
+          "description": "Simultaneous multi-parameter measurement for environmental labs and water treatment plants."
+        },
+        "bod": {
+          "title": "BOD analysis",
+          "category": "BOD Analysis",
+          "description": "Biochemical Oxygen Demand measurement systems for environmental and wastewater labs."
+        }
+      }
+    },
+    "qatana": {
+      "title": "Quality & Innovation — Jordan",
+      "subtitle": "Regional partner for scientific and laboratory instruments",
+      "items": {
+        "lab": {
+          "title": "General lab equipment",
+          "category": "Lab Equipment",
+          "description": "Ovens, incubators, mixers, centrifuges, and everyday essential laboratory equipment."
+        },
+        "research": {
+          "title": "Specialized research instruments",
+          "category": "Research",
+          "description": "High-precision instruments for university research labs and research centers."
+        },
+        "consumables": {
+          "title": "Consumables & reagents",
+          "category": "Consumables",
+          "description": "Reagents, analytical consumables, and all daily lab essentials."
+        }
+      }
+    },
+    "viewDetails": "Learn more"
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Need a technical consultation or quote?",
+      "subtitle": "Fill in the form or reach us directly via WhatsApp or phone — we respond the same day."
+    },
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your full name",
+      "email": "Email",
+      "emailPlaceholder": "name@example.com",
+      "phone": "Phone number",
+      "phonePlaceholder": "+20 1xx xxx xxxx",
+      "subject": "Subject",
+      "subjectPlaceholder": "e.g. Inquiry about PC-Titrate",
+      "message": "Message details",
+      "messagePlaceholder": "Tell us about your needs in detail…",
+      "submit": "Send message",
+      "submitting": "Sending…",
+      "success": "Your message was sent successfully. We'll get back to you soon.",
+      "errorGeneric": "Something went wrong. Try again or message us on WhatsApp.",
+      "fallbackNotice": "The form will open your email app pre-filled. Just hit Send.",
+      "validation": {
+        "nameMin": "Name must be at least 2 characters",
+        "emailInvalid": "Invalid email address",
+        "phoneMin": "Phone must be at least 8 digits",
+        "subjectMin": "Subject must be at least 3 characters",
+        "messageMin": "Message must be at least 10 characters"
+      }
+    },
+    "info": {
+      "title": "Reach us directly",
+      "phoneLabel": "Phone & WhatsApp",
+      "emailLabel": "Email",
+      "addressLabel": "Location",
+      "hoursLabel": "Working hours",
+      "hoursValue": "Sat – Thu | 9 AM – 6 PM"
+    }
+  },
+  "partners": {
+    "hero": {
+      "eyebrow": "Partners",
+      "title": "Strategic partnerships for guaranteed quality",
+      "subtitle": "We work with leading scientific instrument manufacturers to deliver original products with the highest standards."
+    }
+  },
+  "footer": {
+    "tagline": "Professional scientific & laboratory solutions for Egypt and the MENA region.",
+    "quickLinks": "Quick links",
+    "partners": "Our partners",
+    "contact": "Contact",
+    "rights": "All rights reserved",
+    "owner": "Eng. Wael Elsayed Elsharkawy"
+  }
+}
