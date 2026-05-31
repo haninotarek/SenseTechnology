@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: '%s | Sense Technology',
   },
   description:
-    'Sense Technology — authorized distributor of Mantech (Canada) and Quality & Innovation Technologies (Jordan).',
+    'Sense Technology — distributor of MANTECH (Canada) and Quality & Innovation Technologies (Jordan).',
 };
 
 export default function RootLayout({

@@ -32,7 +32,7 @@ export const siteConfig = {
   },
   partners: {
     mantech: {
-      name: 'Mantech Inc.',
+      name: 'MANTECH',
       url: 'https://www.mantech-inc.com',
     },
     qatana: {

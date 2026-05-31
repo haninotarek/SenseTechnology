@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Sense Technology | Scientific & Laboratory Equipment Supplier",
-    "description": "Sense Technology — authorized distributor of Mantech (Canada) and Quality & Innovation Technologies (Jordan). Scientific, laboratory, and research equipment plus everything related to gases across Egypt and MENA."
+    "description": "Sense Technology — distributor of MANTECH (Canada) and Quality & Innovation Technologies (Jordan). Scientific, laboratory, and research equipment plus everything related to gases across Egypt and MENA."
   },
   "nav": {
     "home": "Home",
@@ -32,7 +32,7 @@
   },
   "home": {
     "hero": {
-      "badge": "Authorized distributor of Mantech Canada",
+      "badge": "Distributor of MANTECH Canada",
       "title": "Professional scientific & laboratory solutions",
       "titleHighlight": "across Egypt and the MENA region",
       "subtitle": "Sense Technology specializes in supplying scientific, laboratory, and research equipment — plus everything related to gases — to universities, research centers, and industry.",
@@ -42,7 +42,7 @@
       "stat1Value": "15+",
       "stat2Label": "Clients & partners",
       "stat2Value": "200+",
-      "stat3Label": "Authorized distributorships",
+      "stat3Label": "Distributorships",
       "stat3Value": "2"
     },
     "services": {
@@ -73,9 +73,9 @@
       "title": "We distribute products from world-leading companies",
       "subtitle": "Authorized partnerships that guarantee instrument quality and after-sales service.",
       "mantech": {
-        "name": "Mantech Inc.",
+        "name": "MANTECH",
         "country": "Canada",
-        "tagline": "Primary authorized distributor",
+        "tagline": "Distributor",
         "description": "Canadian instruments specialized in water and environmental analysis — high precision and industrial reliability.",
         "cta": "Visit website"
       },
@@ -125,13 +125,13 @@
       "eyebrow": "Our story",
       "title": "From an engineering vision to an authorized partner of leading manufacturers",
       "p1": "Sense Technology was founded on a simple conviction: Egyptian labs and factories deserve direct access to the latest scientific instruments with the same quality and technical support standards available in global markets.",
-      "p2": "Led by Eng. Wael Elsayed Elsharkawy, we have built strategic partnerships with Mantech Canada for water and environmental analysis, and Quality & Innovation Technologies in Jordan for scientific instruments — delivering original products with fast local technical support."
+      "p2": "Led by Eng. Wael Elsayed Elsharkawy, we have built strategic partnerships with MANTECH Canada for water and environmental analysis, and Quality & Innovation Technologies in Jordan for scientific instruments — delivering original products with fast local technical support."
     },
     "owner": {
       "eyebrow": "Founder",
       "name": "Eng. Wael Elsayed Elsharkawy",
       "role": "Chemical Engineer — Sales & Technical Support",
-      "bio": "Chemical engineer with extensive experience in technical sales and the supply of scientific and laboratory equipment. Authorized distributor for Quality & Innovation Technologies in Jordan (formerly Qatana Scientific) and Mantech Canada, specialists in water analysis instruments. Passionate about bridging engineering knowledge with the practical needs of labs and factories.",
+      "bio": "Chemical engineer with extensive experience in technical sales and the supply of scientific and laboratory equipment. Distributor for Quality & Innovation Technologies in Jordan (formerly Qatana Scientific) and MANTECH Canada, specialists in water analysis instruments. Passionate about bridging engineering knowledge with the practical needs of labs and factories.",
       "tag1": "Chemical engineering",
       "tag2": "Technical sales expert",
       "tag3": "Gas systems specialist"
@@ -164,7 +164,7 @@
         "title": "Scientific & laboratory equipment supply",
         "description": "Certified laboratory, research, and scientific instruments from global partners — original products with manufacturer warranty.",
         "features": [
-          "Water & environmental analysis instruments from Mantech Canada",
+          "Water & environmental analysis instruments from MANTECH Canada",
           "Diverse lab instruments from Quality & Innovation Jordan",
           "Original warranty and certified spare parts",
           "On-site delivery and installation"
@@ -228,15 +228,15 @@
     "hero": {
       "eyebrow": "Products",
       "title": "Scientific instruments from world-class partners",
-      "subtitle": "Browse the categories we distribute from Mantech Canada and Quality & Innovation Jordan."
+      "subtitle": "Browse the categories we distribute from MANTECH Canada and Quality & Innovation Jordan."
     },
     "filters": {
       "all": "All products",
-      "mantech": "Mantech (Canada)",
+      "mantech": "MANTECH (Canada)",
       "qatana": "Quality & Innovation (Jordan)"
     },
     "mantech": {
-      "title": "Mantech Inc. — Canada",
+      "title": "MANTECH — Canada",
       "subtitle": "Specialists in water and environmental analysis with industrial precision",
       "items": {
         "water": {

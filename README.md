@@ -3,7 +3,7 @@
 # 🧪 Sense Technology
 ### سينس تكنولوجي
 
-A bilingual (Arabic / English) corporate website for **Sense Technology** — a chemical engineering company in Egypt that supplies scientific & laboratory equipment and serves as an authorized distributor for **Mantech (Canada)** and **Quality & Innovation Technologies (Jordan)**.
+A bilingual (Arabic / English) corporate website for **Sense Technology** — a chemical engineering company in Egypt that supplies scientific & laboratory equipment and serves as a distributor for **MANTECH (Canada)** and **Quality & Innovation Technologies (Jordan)**.
 
 <br />
 
@@ -69,7 +69,7 @@ A bilingual (Arabic / English) corporate website for **Sense Technology** — a 
 | 🏠 **Home** | Hero, services preview, partners spotlight, why-us, CTA |
 | 👤 **About** | Company story, founder bio (Eng. Wael Elsharkawy), vision & mission |
 | 🔧 **Services** | Equipment supply, technical support, gas solutions, consulting + 4-step process |
-| 📦 **Products** | Mantech & Quality & Innovation showcase with interactive filters |
+| 📦 **Products** | MANTECH & Quality & Innovation showcase with interactive filters |
 | 🤝 **Partners** | Detailed strategic-partnership information |
 | ✉️ **Contact** | Validated form + direct contact info (phone, WhatsApp, email, address) |
 
